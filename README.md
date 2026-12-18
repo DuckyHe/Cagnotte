@@ -76,7 +76,7 @@ uv run archilog remboursements --cagnotte-id <id>
 Exemple de sortie :
 ```
 Remboursements à effectuer :
-  Bob doit 15.00€ à Alice
+  Jhon doit 15.00€ à Alice
   Charlie doit 7.50€ à Alice
 ```
 
